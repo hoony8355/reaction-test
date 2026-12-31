@@ -368,7 +368,7 @@ function showResult(avg,best){
   var txt=avg<200?'Faster than the typical average (about 200-270 ms, rough guide)!':avg<=270?'Within the typical average range (about 200-270 ms, rough guide).':'A bit slower than the typical average (about 200-270 ms, rough guide). Check your device lag and condition.';
   $('rCmpText').textContent=txt;
   var rows='<tr><th>Age group</th><th>Reference</th><th>You</th></tr>';
-  CMP.forEach(function(r){var pos=avg<r[1]?'Faster than average':avg<=r[2]?'Average range':'Slower than average';rows+='<tr><td>'+r[0]+'</td><td>약 '+r[1]+'~'+r[2]+'ms</td><td>'+pos+'</td></tr>'});
+  CMP.forEach(function(r){var pos=avg<r[1]?'Faster than average':avg<=r[2]?'Average range':'Slower than average';rows+='<tr><td>'+r[0]+'</td><td>about '+r[1]+'-'+r[2]+'ms</td><td>'+pos+'</td></tr>'});
   $('rCmp').innerHTML=rows;
   $('rNote').textContent='';
   modal.classList.add('show');
